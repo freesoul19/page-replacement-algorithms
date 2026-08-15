@@ -1,0 +1,11 @@
+# Compiled Binaries
+page_replacement
+page_replacement.exe
+*.o
+*.obj
+
+# OS metadata
+.DS_Store
+Thumbs.db
+*.swp
+*~
